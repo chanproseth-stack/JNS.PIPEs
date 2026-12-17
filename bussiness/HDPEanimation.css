@@ -1,0 +1,247 @@
+/* loading page */
+html {
+  scroll-behavior: smooth;
+}
+#mainpage {
+  display: none;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  padding-bottom: 40px;
+}
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  background-color: aliceblue;
+}
+.loading-btn {
+  max-width: 250px;
+  padding: 15px 20px;
+  font-size: clamp(14px, 2vw, 18px);
+  cursor: pointer;
+}
+.loading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 50px;
+  margin-top: 80px;
+}
+.brand {
+  align-items: center;
+  display: block;
+  justify-content: center;
+  padding-top: 20px;
+}
+.brand img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  object-fit: contain;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#followme {
+  font-size: 18px;
+  border-radius: 10px;
+  background-color: hwb(230 15% 51%);
+  padding: 20px;
+  color: #ffffff;
+  display: inline-flex;
+  border: 1px;
+  transition: all 0.9s ease;
+}
+#followme:hover {
+  background-color: lch(65.36% 48.23 258.81);
+  transition: 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0px 0px 10px 2px oklab(48.732% -0.03518 -0.16979);
+  transform: scale(1.05);
+}
+
+#followme .arrow {
+  display: inline-flex;
+  position: relative;
+  left: 5px;
+  transition: 0.3s ease;
+}
+#followme:hover .arrow {
+  transform: translatex(10px);
+}
+/*navbar*/
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  width: auto;
+  padding: 10px 10px;
+  align-items: center;
+  gap: 72px;
+  background: linear-gradient(to right, #05057b, hsl(198, 72%, 54%));
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  object-fit: cover;
+  flex-wrap: nowrap;
+}
+.nav-bar img {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+  margin: 10px;
+}
+
+.nav-bar h1 {
+  font-size: 15px;
+  color: hsl(208, 84%, 93%);
+}
+.khmer {
+  font-size: 10.7px;
+  color: #000000;
+  width: 100%;
+}
+.pipstyle {
+  align-items: center;
+  display: flex;
+  object-fit: contain;
+  margin: 15px;
+  border-radius: 24px;
+  background-color: #e4eef7;
+  padding: 10px;
+  width: 84%;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  flex-direction: column;
+  gap: 9px;
+  text-align: center;
+}
+.pipstyle-2 {
+  align-items: center;
+  display: flex;
+  object-fit: contain;
+  margin: 15px;
+  border-radius: 24px;
+  background-color: #e4eef7;
+  padding: 10px;
+  max-width: 80%;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  flex-direction: column;
+  gap: 9px;
+  text-align: center;
+}
+.firstct,
+.secondct {
+  flex: 1;
+  min-width: 0;
+}
+.firstct img,
+.secondct img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.pipstyle-2 img {
+  width: 20rem;
+  border-radius: 20px;
+  object-fit: cover;
+}
+.pipstyle img {
+  width: 20rem;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.parent {
+  display: flex;
+  justify-content: space-between;
+
+  gap: 3px;
+  width: 100%;
+  padding: 3px;
+}
+.imgct img {
+  width: 100%;
+  border-radius: 5%;
+}
+.imgct {
+  margin: 10px;
+  display: flex;
+  gap: 4px;
+  overflow: hidden;
+}
+.location {
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+.location a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+footer {
+  background: #196eaf;
+  padding: 30px;
+}
+
+.footer-contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-contact a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-contact i {
+  font-size: 22px;
+}
+.dotscroll {
+  right: 20px;
+  top: 50%;
+  transform: translatey(-50%);
+
+  display: flex;
+
+  gap: 15px;
+
+  z-index: 0;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #aaa;
+  transition: 0.3s;
+}
+
+.advertct {
+  align-items: center;
+  display: flex;
+  object-fit: contain;
+  flex-direction: column;
+}
